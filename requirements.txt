@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+apscheduler
+httpx
+feedparser
+pydantic
+pydantic-settings
+python-dateutil
+tenacity
+pytest
+google-genai
+sqlalchemy[asyncio]
+asyncpg
+
